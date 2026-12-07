@@ -1,10 +1,10 @@
-# larp-amd
+# ProjectMattia
 
-larp is a compatibility layer that runs Xbox Series titles natively on Windows, from files you supply. **larp-amd** is a fork of it that runs well on **AMD Radeon** cards (RX 6000, RX 7000, RX 9000), and it works on NVIDIA and Intel too.
+larp is a compatibility layer that runs Xbox Series titles natively on Windows, from files you supply. **ProjectMattia** is a fork of it that runs well on **AMD Radeon** cards (RX 6000, RX 7000, RX 9000), and it works on NVIDIA and Intel too.
 
-**This repository contains no game files, code or assets.** You supply your own. larp-amd is not affiliated with or endorsed by any game developer or publisher.
+**This repository contains no game files, code or assets.** You supply your own. ProjectMattia is not affiliated with or endorsed by any game developer or publisher.
 
-**[⬇ Download the latest release](https://github.com/iceboerg00/larp-amd/releases/latest)** — one zip, ready to run.
+**[⬇ Download the latest release](https://github.com/uzyyfr-svg/ProjectMattia/releases/tag/ProjectMattia)** — one zip, ready to run.
 
 ---
 
@@ -55,7 +55,7 @@ Every setting says what it does under it. Options that do nothing on your card a
 | "memory allocation of ... bytes failed" | Set Windows' page file to "System managed" (larp needs about 11 GB) |
 | RX 5000, Vega or GTX 10 cards | Not supported: mesh shaders are needed (RX 6000 / RTX 2000 or newer) |
 
-**Reporting a bug:** in the launcher press **"Zip logs for a report"** (your Windows user name is taken out) and attach the zip to an [issue](https://github.com/iceboerg00/larp-amd/issues), with your card, driver version, CPU, RAM and the console you play as.
+**Reporting a bug:** in the launcher press **"Zip logs for a report"** (your Windows user name is taken out) and attach the zip to an [issue](https://github.com/iceboerg00/ProjectMattia/issues), with your card, driver version, CPU, RAM and the console you play as.
 
 > ⚠️ **Never run commands or scripts posted in issue comments**, especially lines with `iex`, `irm` or `powershell`. Bot accounts post malware here disguised as fixes. Real fixes come in a release.
 
@@ -78,6 +78,6 @@ Copy `target\release\larp.exe` into the `bin\` folder of a release package. Ever
 - **[larp](https://github.com/larpcity/larp)** and the **[gamingwithhomie/larp](https://github.com/gamingwithhomie/larp)** fork this one builds on, with their contributors.
 - **[VIctory](https://github.com/Marvisak/VIctory)** by Marvisak and contributors, the base of larp.
 - **[Darner](https://github.com/tyr0nsur/Darner)** (DualSense, button prompts, mouse camera) and **MrEikka/jaxe** (RX 6000 fixes).
-- Everyone whose pull requests are in larp-amd: see the [contributors](https://github.com/iceboerg00/larp-amd/graphs/contributors) and each release's notes.
+- Everyone whose pull requests are in ProjectMattia: see the [contributors](https://github.com/iceboerg00/ProjectMattia/graphs/contributors) and each release's notes.
 
 Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE).
